@@ -16,7 +16,7 @@ This project implements a systematic algorithmic trading strategy on the Bank Ni
 
 ## Files
 * `assignment.py`: Main backtesting engine and geneartes trade_sheet.csv and statistical_analysis.csv.
-* `make_plots.py`: Generates equity curve and drawdown visualizations for backtesting excel file.
+* `matlopts.py`: Generates equity curve and drawdown visualizations for backtesting excel file.
 * `backtest sheet.xlsx`: first sheet serves the guide 
                          second sheet are trade logs
                          third sheet serves the stastical analysis.
